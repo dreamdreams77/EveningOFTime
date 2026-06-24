@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>An Evening of Time</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<div id="scene">
+
+  <!-- Background stars -->
+  <div id="stars"></div>
+
+  <!-- Moon -->
+  <div class="moon"></div>
+  <div class="moon-halo"></div>
+
+  <!-- Willow tree -->
+  <div class="willow">🌳</div>
+
+  <!-- Fairy -->
+  <div class="fairy">🧚</div>
+
+  <!-- DJ Daddy Cool -->
+  <div class="dj">🕺</div>
+
+  <!-- River -->
+  <div class="river"></div>
+
+  <!-- Narrative & Controls Panel -->
+  <div id="panel">
+    <h2>An Evening of Time</h2>
+
+    <div id="chapter-label">
+      Chapter: <span id="chapter-name">Moonlit Arrival</span>
+    </div>
+
+    <div id="story"></div>
+
+    <div id="hidden-msg"></div>
+
+    <div id="progress-wrap">
+      <div id="progress-label">0 / 21 items collected</div>
+      <div id="progress-bar"><div id="progress-fill"></div></div>
+    </div>
+
+    <hr style="border:none; border-top:1px solid rgba(255,255,255,0.08); margin: 10px 0;">
+
+    <p style="font-size:0.75rem; color:#7a9ab8; margin-bottom:8px;">Collect items to unlock scenes:</p>
+    <div id="buttons"></div>
+
+    <button id="advance-btn" onclick="advance()">→ Advance Chapter</button>
+  </div>
+
+  <!-- Inventory Panel -->
+  <div id="inventory">
+    <h3>✦ Inventory</h3>
+    <div id="inv"></div>
+    <hr>
+    <h3>↳ Unlocked</h3>
+    <div id="events"></div>
+  </div>
+
+</div>
+
+<script src="assets/js/game.js"></script>
+</body>
+</html>
